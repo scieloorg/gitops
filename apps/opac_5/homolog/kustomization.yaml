@@ -15,7 +15,7 @@ replicas:
 images:
   - name: infrascielo/opac_5
     newName: infrascielo/opac_5
-    digest: sha256:9359592c5cbadcce04b456f239540893fe9efe7ebb470274f1b9cffdb7b8ded0
+    digest: sha256:44c3c7c2c9f79e06f07845be75dba28c0e882af1edd8b13b0a7361e12b39db82
 
 # JSON patch só para Service
 patches:
